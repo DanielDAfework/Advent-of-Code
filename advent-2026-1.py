@@ -2001,6 +2001,3 @@ def part_2():
         curr = max_heap[i]
         least_common_mult = least_common_mult * curr[1]
     return least_common_mult
-
-#print("part1:", part_1())
-print("part2:", part_2())
