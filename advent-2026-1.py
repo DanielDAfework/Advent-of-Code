@@ -1988,7 +1988,6 @@ def part_1():
 
 def part_2():
     input_freq = Counter(input)
-    print(input_freq)
     max_heap = []
 
     for num, freq in input_freq.items():
